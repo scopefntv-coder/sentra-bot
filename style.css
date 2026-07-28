@@ -1,0 +1,122 @@
+/* SENTRA — Modern Trust & Safety theme
+   Dark background, cyan/blue neon accents, responsive layout
+*/
+
+:root{
+  --bg:#00151a;
+  --panel:#071b20;
+  --muted:#86a6ad;
+  --cyan:#00f0ff;
+  --cyan-2:#00c6ff;
+  --accent:#4dd0e1;
+  --glass: rgba(255,255,255,0.02);
+  --radius:12px;
+  --max-width:1100px;
+  --mono: 'Courier New', monospace;
+  font-synthesis: none;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background: linear-gradient(180deg,#00151a 0%, #02131a 60%);
+  color:#dff6fb;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.55;
+  -webkit-text-size-adjust:100%;
+}
+
+.container{max-width:var(--max-width);margin:0 auto;padding:24px}
+
+/* Header */
+.site-header{backdrop-filter: blur(6px);position:sticky;top:0;z-index:40;background:linear-gradient(180deg, rgba(0,0,0,0.12), rgba(0,0,0,0.06));border-bottom:1px solid rgba(255,255,255,0.03)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;text-decoration:none;color:inherit;gap:12px}
+.brand .logo{width:46px;height:46px;filter:drop-shadow(0 4px 18px rgba(0,200,255,0.06))}
+.brand-text{display:flex;flex-direction:column;line-height:1}
+.site-name{font-weight:700;font-size:16px;letter-spacing:1px}
+.site-sub{font-size:12px;color:var(--muted)}
+
+/* Nav */
+.nav{display:flex;align-items:center;gap:12px}
+.nav-link{color:var(--muted);text-decoration:none;padding:10px;border-radius:8px}
+.nav-link:hover,.nav-link.active{color:var(--cyan);background:rgba(0,198,255,0.03)}
+.cta{background:linear-gradient(90deg,var(--cyan),var(--cyan-2));color:#001; padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600}
+.menu-toggle{display:none;background:none;border:0;padding:10px}
+
+/* Hero */
+.hero{Padding:46px 0}
+.hero-grid{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center}
+.hero-content h1{font-size:44px;margin:0}
+.hero-content h1 .neon{
+  color:var(--cyan);
+  text-shadow:0 0 8px rgba(0,240,255,0.18),0 0 20px rgba(0,160,255,0.06);
+  font-weight:800;
+  letter-spacing:1px;
+}
+.lead{color:var(--muted);font-size:16px;margin-top:8px}
+.feature-list{margin:18px 0 22px;padding-left:18px;color:var(--muted)}
+.btn{display:inline-block;text-decoration:none;border-radius:10px;padding:10px 14px;font-weight:600}
+.btn-primary{background:linear-gradient(90deg,var(--cyan),#66f2ff);color:#002020}
+.btn-ghost{border:1px solid rgba(255,255,255,0.04);color:var(--muted);margin-left:8px}
+
+/* Console card */
+.hero-card{display:flex;align-items:center;justify-content:center}
+.sentra-console{width:100%;background:linear-gradient(180deg, rgba(7,27,32,0.9), rgba(5,17,20,0.8));border-radius:14px;padding:12px;border:1px solid rgba(0,200,255,0.06);box-shadow:0 6px 24px rgba(0,0,0,0.6)}
+.console-header{display:flex;gap:8px;padding:6px}
+.dot{width:10px;height:10px;border-radius:50%}
+.dot-red{background:#ff6b6b}
+.dot-yellow{background:#ffd36b}
+.dot-green{background:#6bffb5}
+.console-body{background:linear-gradient(90deg, rgba(0,0,0,0.18), rgba(255,255,255,0.01));padding:14px;border-radius:8px;margin-top:8px}
+.console-body pre{margin:0;color:var(--accent);font-family:var(--mono);font-size:13px;white-space:pre-wrap}
+
+/* About and cards */
+.about{padding:36px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:18px;border:1px solid rgba(255,255,255,0.02)}
+.card h3{margin-top:0;color:var(--cyan)}
+
+/* Docs (terms / privacy) */
+.docs{padding:36px 0}
+.docs article{background:var(--panel);padding:28px;border-radius:12px;border:1px solid rgba(0,255,255,0.03)}
+.docs h1{margin-top:0;color:var(--cyan)}
+.docs h2{color:var(--cyan-2);margin-top:18px}
+.muted{color:var(--muted)}
+.small{font-size:13px}
+
+/* Footer */
+.site-footer{margin-top:40px;border-top:1px solid rgba(255,255,255,0.03);padding:22px 0}
+.footer-grid{display:flex;gap:16px;align-items:center;justify-content:space-between}
+.footer-links a{color:var(--muted);text-decoration:none;margin-right:10px}
+.footer-legal{color:var(--muted);text-align:right}
+.footer-brand strong{color:var(--cyan)}
+
+/* Responsive */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{order:2}
+  .cards{grid-template-columns:repeat(1,1fr)}
+  .nav{position:fixed;right:12px;top:64px;flex-direction:column;gap:8px;background:transparent;padding:12px;border-radius:12px;display:none}
+  .nav.open{display:flex}
+  .menu-toggle{display:block}
+  .menu-toggle span{display:block;width:24px;height:2px;background:var(--muted);margin:5px 0;border-radius:2px}
+  .menu-toggle.open span{background:var(--cyan)}
+}
+
+/* Accessibility focus */
+a:focus,button:focus{outline:2px solid rgba(0,240,255,0.12);outline-offset:2px}
+
+/* subtle glow animation */
+@keyframes float {
+  0%{transform:translateY(0)}
+  50%{transform:translateY(-6px)}
+  100%{transform:translateY(0)}
+}
+.hero-card .sentra-console{animation:float 6s ease-in-out infinite}
+
+/* small utility */
+.text-center{text-align:center}

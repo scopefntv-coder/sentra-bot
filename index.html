@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SENTRA — Discord Trust Operations</title>
+  <meta name="description" content="SENTRA — Discord Trust & Safety: AI Safety & Security Platform for moderation, report management, and community protection." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#00151a" />
+</head>
+<body class="page">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><defs/><rect x="6" y="6" width="52" height="52" rx="10" fill="none" stroke="url(#g)" stroke-width="2"/></svg>
+        <div class="brand-text">
+          <span class="site-name">SENTRA</span>
+          <span class="site-sub">Discord Trust Operations</span>
+        </div>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="terms.html" class="nav-link">Terms of Service</a>
+        <a href="privacy.html" class="nav-link">Privacy Policy</a>
+        <a class="cta" href="https://discord.gg/REPLACE_WITH_INVITE" target="_blank" rel="noopener">Support</a>
+      </nav>
+
+      <button id="menuToggle" class="menu-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1><span class="neon">SENTRA</span></h1>
+          <p class="lead">Discord Trust Operations — AI Safety &amp; Security Platform built to protect communities with intuitive moderation, report management, and security automation.</p>
+          <ul class="feature-list">
+            <li>Automated moderation & safety tooling</li>
+            <li>Secure report intake & case management</li>
+            <li>Real-time security event detection</li>
+            <li>Configurable roles & permission-aware actions</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://discord.gg/REPLACE_WITH_INVITE" target="_blank" rel="noopener">Join Support Server</a>
+            <a class="btn btn-ghost" href="terms.html">Terms & Privacy</a>
+          </div>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="sentra-console">
+            <div class="console-header">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <div class="console-body">
+              <pre><code>
+[SENTRA] Initializing trust operations...
+→ Monitoring 12 servers
+→ Active reports: 3
+→ Latest event: suspicious-invite-detected (GuildID: 123456789012345678)
+              </code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about container">
+      <h2>Designed for Trust & Safety</h2>
+      <p>SENTRA integrates with server roles and permissions to enable moderators and safety teams to efficiently process reports, detect abuse, and prevent escalations while preserving audit trails and privacy controls.</p>
+      <div class="cards">
+        <article class="card">
+          <h3>Moderation Tools</h3>
+          <p>Automated action suggestions, evidence capture, and case tracking—engineered to reduce manual work and speed up response times.</p>
+        </article>
+        <article class="card">
+          <h3>Security Events</h3>
+          <p>Realtime detection of suspicious invites, raids, and rule-violations; configurable thresholds and alert routing for safety teams.</p>
+        </article>
+        <article class="card">
+          <h3>Audit & Reports</h3>
+          <p>Secure logs, moderated report intake, and exportable case histories to support transparent moderation and appeals handling.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <strong>SENTRA</strong>
+        <div class="muted">Discord Trust Operations • AI Safety &amp; Security Platform</div>
+      </div>
+      <div class="footer-links">
+        <a href="terms.html">Terms of Service</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="https://discord.gg/REPLACE_WITH_INVITE" target="_blank" rel="noopener">Support</a>
+      </div>
+      <div class="footer-legal">
+        <div>© <span id="year"></span> SENTRA. All rights reserved.</div>
+        <div class="muted">Developer: scopefntv-coder • <a href="mailto:contact@scopefntv-coder.dev">contact@scopefntv-coder.dev</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('nav');
+    menuToggle.addEventListener('click', () => {
+      nav.classList.toggle('open');
+      menuToggle.classList.toggle('open');
+    });
+    // Set current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
